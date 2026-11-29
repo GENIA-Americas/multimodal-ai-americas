@@ -11,7 +11,7 @@ The project is early. The first concrete piece is **AmeriNLI**, a natural langua
 
 | Piece | State |
 |-------|-------|
-| [AmeriNLI](datasets/amerinli/) | 5-example seed sample, JSON schema, validator. Open for contributions. |
+| [AmeriNLI](datasets/amerinli/) | 25 examples so far (5 seed, 20 from Puerto Rico), JSON schema, validator. Open for contributions. |
 | RegioNER (NER benchmark) | Planned. No data or code yet. |
 | Benchmark evaluation scripts | Planned. See [research/benchmarks](research/benchmarks/). |
 | [AmeriXLM](models/) | Not trained. No weights. The [Hugging Face repo](https://huggingface.co/genia-americas/ameri-xlm) is a placeholder. |
