@@ -8,7 +8,7 @@ Status: AmeriXLM is not trained, and AmeriNLI and RegioNER are not fully release
 
 ## 2. AmeriNLI v0.1 (real data, small)
 - [x] Validator, stats script, and CI in `tools/` and `.github/workflows/`
-- [ ] First batch of contributed examples under `datasets/amerinli/submissions/`
+- [x] First batch of contributed examples under `datasets/amerinli/submissions/` (20, Puerto Rico)
 - [x] Writing guidelines (`datasets/amerinli/GUIDELINES.md`)
 - [ ] Agreement numbers published
 - [ ] Dataset card and release on the Hugging Face Hub

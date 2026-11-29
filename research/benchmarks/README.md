@@ -2,7 +2,7 @@
 
 Specs for benchmarks aimed at regional language and applied AI tasks in the Americas.
 
-**Early stage.** The only benchmark with any data in this repo is AmeriNLI, as a 5-example seed sample. There are no published baseline results and no evaluation scripts yet. Everything below describes design targets, and each section says what exists today.
+**Early stage.** The only benchmark with any data in this repo is AmeriNLI, as 25 examples: a 5-example seed sample and 20 contributed from Puerto Rico. There are no published baseline results and no evaluation scripts yet. Everything below describes design targets, and each section says what exists today.
 
 ## Index
 
@@ -25,7 +25,7 @@ Why regional benchmarks at all: general benchmarks such as GLUE were not built t
 
 Given a premise and a hypothesis, classify the relationship as entailment, contradiction, or neutral.
 
-**Exists today:** a seed sample, a JSON schema, a validator (`tools/validate_amerinli.py`), and an open submission folder.
+**Exists today:** a seed sample, 20 contributed examples from Puerto Rico, a JSON schema, a validator (`tools/validate_amerinli.py`), and an open submission folder.
 
 **Design targets:**
 - Sources: premises and hypotheses written by contributors in their own regional Spanish, across news, legal, agriculture, health, education, commerce, culture, and environment domains
