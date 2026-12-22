@@ -40,9 +40,11 @@ def check_record(rec, required, props, allow_extra):
             continue
         if "minLength" in spec and len(value.strip()) < spec["minLength"]:
             problems.append(f"'{key}' must be at least {spec['minLength']} characters")
+        if "maxLength" in spec and len(value.strip()) > spec["maxLength"]:
+            problems.append(f"'{key}' must be at most {spec['maxLength']} characters")
         if "enum" in spec and value not in spec["enum"]:
             problems.append(f"'{key}' must be one of {spec['enum']}")
-        if "pattern" in spec and not re.search(spec["pattern"], value):
+        if "pattern" in spec and not re.fullmatch(spec["pattern"], value):
             problems.append(f"'{key}' must match {spec['pattern']}")
     return problems
 
