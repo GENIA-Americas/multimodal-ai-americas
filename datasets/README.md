@@ -17,7 +17,7 @@ Catalog of datasets relevant to AI in the Americas: ones built in this project, 
 | Dataset | Coverage | Format | Access | Notes |
 |---------|----------|--------|--------|-------|
 | CONAB crop production statistics | Brazil | CSV | https://www.conab.gov.br | Harvest data by state and crop |
-| SIAP agricultural statistics | Mexico | CSV | https://www.gob.mx/siap | Crop production, livestock, fisheries |
+| SIAP agricultural statistics | Mexico | CSV | https://www.gob.mx/agricultura/dgsiap | Crop production, livestock, fisheries |
 | INDEC agricultural census | Argentina | CSV | https://www.indec.gob.ar | National agricultural census |
 | FAOSTAT | Global, filter to the Americas | CSV/JSON | https://www.fao.org/faostat | Production and trade statistics |
 
@@ -44,9 +44,9 @@ Gaps:
 
 | Dataset | Coverage | Format | Access | Notes |
 |---------|----------|--------|--------|-------|
-| CEPAL/ECLAC statistics | Latin America and the Caribbean | CSV | https://statistics.cepal.org | Macroeconomic and social indicators |
+| CEPAL/ECLAC statistics | Latin America and the Caribbean | CSV | https://statistics.cepal.org/portal/cepalstat/ | Macroeconomic and social indicators |
 | World Bank Open Data | Global, filter to the Americas | CSV/API | https://data.worldbank.org | Development indicators, API available |
-| CNBV financial inclusion data | Mexico | CSV | https://www.cnbv.gob.mx | Banking access, credit, remittances |
+| CNBV financial inclusion data | Mexico | CSV | https://www.gob.mx/cnbv | Banking access, credit, remittances |
 | BCB financial system data | Brazil | CSV | https://www.bcb.gov.br | Financial system statistics |
 
 Gaps:
@@ -72,7 +72,7 @@ Gaps:
 
 | Dataset | Coverage | Format | Access | Notes |
 |---------|----------|--------|--------|-------|
-| PAHO health data | Regional | CSV | https://www.paho.org/data | Pan American Health Organization statistics |
+| PAHO health data | Regional | CSV | https://opendata.paho.org/en | Pan American Health Organization statistics |
 | DATASUS | Brazil | CSV | https://datasus.saude.gov.br | National health system data |
 | SINAVE | Mexico | CSV | https://www.gob.mx/salud | Epidemiological surveillance |
 
@@ -85,8 +85,8 @@ Gaps:
 
 | Dataset | Coverage | Format | Access | Notes |
 |---------|----------|--------|--------|-------|
-| OpenStreetMap extracts | South America | PBF/GeoJSON | https://download.geofabrik.de/south-america.html | Roads, rail, infrastructure |
-| CEPAL trade data | Latin America and the Caribbean | CSV | https://statistics.cepal.org | International trade flows |
+| OpenStreetMap extracts | South America | PBF/GeoJSON | http://download.geofabrik.de/south-america/index.html | Roads, rail, infrastructure |
+| CEPAL trade data | Latin America and the Caribbean | CSV | https://statistics.cepal.org/portal/cepalstat/ | International trade flows |
 | Panama Canal Authority statistics | Panama | CSV | https://www.pancanal.com | Canal traffic and vessels |
 
 ## Datasets built here
